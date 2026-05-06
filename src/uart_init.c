@@ -1,5 +1,6 @@
 #include "uart_init.h"
-#include <stdint-gcc.h>
+#include "esp_common.h"
+#include "esp_system.h"
 
 /**
  * Configure UART0 baud rate to 115200

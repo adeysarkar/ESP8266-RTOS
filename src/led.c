@@ -3,6 +3,8 @@
 #include "freertos/task.h"
 #include "gpio.h"
 #include "led.h"
+#include "esp_common.h"
+#include "esp_system.h"
 
 /**
  * LED blink task - blinks LED on GPIO2
